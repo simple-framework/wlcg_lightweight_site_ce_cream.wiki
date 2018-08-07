@@ -3,7 +3,8 @@
 **Release Manager:** Mayank Sharma (@maany)
 
 **Minimum supported SIMPLE Grid Framework version:** 1.0
-Tag for issues : 1.16.4/2.5.13
+
+Tag for issues: 1.16.4/2.5.13-1
 
 
 |Feature | Description| Issues |
