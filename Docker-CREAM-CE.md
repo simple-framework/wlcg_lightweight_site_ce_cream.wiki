@@ -5,7 +5,8 @@
 ```
 sudo mkdir ~/wlcg_lightweight_site_ce_cream/yaim/ce-config/host-certificates
 
-sudo openssl pkcs12 -in YOURCREAM.p12 -clcerts -nokeys -out ~/wlcg_lightweight_site_ce_cream/yaim/ce-config/host-certificates/hostcert.pem
+oppenssl pkcs12 -in ce-simple.p12 -clcerts -nokeys -out hostcert.pem
+openssl pkcs12 -in ce-simple.p12 -nocerts -nodes -out hostkey.pem
 
 chmod -R 744 ./ce-config/
 
