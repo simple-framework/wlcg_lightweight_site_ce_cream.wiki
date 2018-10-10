@@ -78,7 +78,7 @@ Ref:https://docs.docker.com/engine/swarm/#whats-next
 /usr/sbin/edg-pbs-shostsequiv
 ```
 
-## Testing
+## Testing (need to be done at WN side)
 
 ```
 ssh wn-simple10
