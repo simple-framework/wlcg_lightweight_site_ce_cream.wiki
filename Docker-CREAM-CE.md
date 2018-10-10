@@ -1,5 +1,3 @@
-# Installing CREAM Docker image
-
 ## GRID CERTIFICATES
 * Request, download and import the certificate host machine at https://ca.cern.ch
 ```
