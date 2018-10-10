@@ -25,7 +25,8 @@ systemctl start docker
 
 * Shutdown the Firewall
 ```
- sudo systemctl stop firewalld
+sudo systemctl disable firewalld
+sudo systemctl stop firewalld
 ```
 
 * Disable SELINUX editing the config file and Change to "Disable"
