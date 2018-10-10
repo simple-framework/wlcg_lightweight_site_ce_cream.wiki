@@ -47,21 +47,43 @@ sudo docker swarm init
 sudo docker network create --attachable --driver=overlay --subnet=10.0.1.0/24 simple
 
 sudo docker network ls
+
 ```
 
 ## Include the real ip to hosts file inside docker container
 
 ```
+docker exec -it ce-simple01.cat.cbpf.br bash
+
+chkconfig iptables off
+
 vi /etc/hosts
 
 XXX.XXX.XXX.XXX ce-simple.cern.ch
 ```
 
-```
 ## DOCKER SWARM WN
 
 * On the client side(Workernode) we will attach to the main network:
+
 ```
 sudo docker swarm join --token YOUR-TOKEN CREAMIPADDRES:2377
 ```
 Ref:https://docs.docker.com/engine/swarm/#whats-next
+
+## Fixing knowhosts
+
+```
+/usr/sbin/edg-pbs-knownhosts
+/usr/sbin/edg-pbs-shostsequiv
+```
+
+## Testing
+
+```
+ssh wn-simple10
+
+su - dteam001
+ssh ce-simple01
+
+```
