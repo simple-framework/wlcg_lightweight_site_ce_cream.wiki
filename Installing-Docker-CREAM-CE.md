@@ -84,5 +84,29 @@ ssh wn-simple10
 
 su - dteam001
 ssh ce-simple01
-
 ```
+## Useful docker commands
+
+List all exited containers
+```
+docker ps -aq -f status=exited
+```
+Remove stopped containers
+```
+docker ps -aq --no-trunc -f status=exited | xargs docker rm
+```
+This command will not remove running containers, only an error message will be printed out for each of them.
+
+Remove dangling/untagged images
+```
+docker images -q --filter dangling=true | xargs docker rmi
+```
+Remove containers created after a specific container
+```
+docker ps --since a1bz3768ez7g -q | xargs docker rm
+```
+Remove containers created before a specific container
+```
+docker ps --before a1bz3768ez7g -q | xargs docker rm
+```
+Reference: https://zaiste.net/removing_docker_containers/
