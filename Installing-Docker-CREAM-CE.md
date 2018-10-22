@@ -1,15 +1,18 @@
 ## GRID CERTIFICATES
 * Request, download and import the certificate host machine at https://ca.cern.ch
 ```
-sudo mkdir ~/wlcg_lightweight_site_ce_cream/yaim/ce-config/host-certificates
 
-oppenssl pkcs12 -in ce-simple.p12 -clcerts -nokeys -out hostcert.pem
+git clone https://github.com/WLCG-Lightweight-Sites/wlcg_lightweight_site_ce_cream
+cd wlcg_lightweight_site_ce_cream
+mkdir ./yaim/ce-config/host-certificates
+cd ./yaim/ce-config/host-certificates
+openssl pkcs12 -in ce-simple.p12 -clcerts -nokeys -out hostcert.pem
 openssl pkcs12 -in ce-simple.p12 -nocerts -nodes -out hostkey.pem
 
-chmod -R 744 ./ce-config/
+chmod -R 744 ./yaim/ce-config
 
-sudo chmod 0600
-wlcg_lightweight_site_ce_cream/yaim/ce-config/CE/host-certificates/host*
+chmod 0600 ./yaim/ce-config/CE/host-certificates/host*
+
 ```
 * Now follow the Steps: https://github.com/WLCG-Lightweight-Sites/wlcg_lightweight_site_ce_cream/tree/master/yaim
 
