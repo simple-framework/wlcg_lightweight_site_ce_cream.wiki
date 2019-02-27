@@ -52,6 +52,9 @@ sudo docker network create --attachable --driver=overlay --subnet=10.0.1.0/24 si
 
 sudo docker network ls
 
+docker swarm join-token worker
+
+
 ```
 
 ## Include the real ip to hosts file inside docker container
